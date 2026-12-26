@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc82371c4d1d1d096a9098dac3fc2c75, type: 3}
+  m_Name: Knife
+  m_EditorClassIdentifier:
+  itemName: Knife
+  itemIcon: {fileID: 21300000, guid: 46f108c1998c3ed4f93173f92de3ccf8, type: 2}
+  prefab: {fileID: 1932611079825437, guid: 2eae28a867671bd4c9a6a5b59f19a391, type: 2}
+  type: 0
+  stackable: 0
+  isFirstPersonItem: 1
+  FPItemIndex: 4
+  description:
+  equipementType: 0
+  weaponType: 1
+  holdAds: 0
+  sniper: 0
+  automaticFire: 0
+  aimAssistStrength: 33.2
+  weaponDamage: 25
+  maxMagazineSize: 0
+  timeBetweenShots: 0.42
+  reloadDuration: 0
+  ammunitionType: {fileID: 0}
+  hitImpact: {fileID: 0}
+  trail: {fileID: 0}
+  fireSFX: {fileID: 8300000, guid: 5d1757f57f009064bad34de64d915716, type: 3}
+  reloadSFX: {fileID: 0}
+  aimSFX: {fileID: 0}
+  cancelAimSFX: {fileID: 0}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Splash 0.unity
+    guid: cf9c8d4912b969a42b3ad16d8e56ed63
+  - enabled: 1
+    path: Assets/Scenes/menu.unity
+    guid: 6462bcbeb41f1974f90a2d6282be93f8
+  - enabled: 1
+    path: Assets/Scenes/Splash.unity
+    guid: e3f270105981c1541b6b717abc1e6a7b
+  - enabled: 1
+    path: Assets/Scenes/Game.unity
+    guid: 53fc232915b1c034ab8645925baa94e0
+  - enabled: 0
+    path: Assets/AMFPC/Demo Scene/DemoScene.unity
+    guid: 12f9ac18430e6be4dabf38709e67be96
+  m_configObjects: {}

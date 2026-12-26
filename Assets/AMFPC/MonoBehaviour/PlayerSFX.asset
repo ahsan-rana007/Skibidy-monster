@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a2dfed42d9991f0b4180404d88b75df, type: 3}
+  m_Name: PlayerSFX
+  m_EditorClassIdentifier:
+  walkSFX:
+  - {fileID: 8300000, guid: 2f94e76d5a78cf4458deeb25443ec4c1, type: 3}
+  - {fileID: 8300000, guid: ed0bca81434700d40be2d140aefce8eb, type: 3}
+  - {fileID: 8300000, guid: fc361aa11925ee74395004f8557549fa, type: 3}
+  - {fileID: 8300000, guid: d16537a8c8a6a6b4ea38d4fd2a612886, type: 3}
+  - {fileID: 8300000, guid: 31bebc77200ab924b8b257f4d94e3c11, type: 3}
+  - {fileID: 8300000, guid: 193b6760eda37de41b2ad178e059a1a3, type: 3}
+  - {fileID: 8300000, guid: 9e038d01d8f54b24d88e19bf4e41ce04, type: 3}
+  runSFX:
+  - {fileID: 8300000, guid: 2f94e76d5a78cf4458deeb25443ec4c1, type: 3}
+  - {fileID: 8300000, guid: ed0bca81434700d40be2d140aefce8eb, type: 3}
+  - {fileID: 8300000, guid: fc361aa11925ee74395004f8557549fa, type: 3}
+  - {fileID: 8300000, guid: d16537a8c8a6a6b4ea38d4fd2a612886, type: 3}
+  - {fileID: 8300000, guid: 31bebc77200ab924b8b257f4d94e3c11, type: 3}
+  - {fileID: 8300000, guid: 193b6760eda37de41b2ad178e059a1a3, type: 3}
+  - {fileID: 8300000, guid: 9e038d01d8f54b24d88e19bf4e41ce04, type: 3}
+  jumpSFX:
+  - {fileID: 8300000, guid: bb93cbb0d5eea4a48a3d7db3dffbd6db, type: 3}
+  - {fileID: 8300000, guid: 466fc2ff7c2e88c459d7b3c7bb5489e3, type: 3}
+  landSFX:
+  - {fileID: 8300000, guid: 8f38d0574ed40ff498367f3307df4ee9, type: 3}
+  - {fileID: 8300000, guid: 318cae49e9cf1124b94783da4ac8cf95, type: 3}
+  - {fileID: 8300000, guid: 24f35ea9530da1b4c84a0bf4bd0c51ee, type: 3}
+  slideSFX:
+  - {fileID: 8300000, guid: 33b25726ac8c56746b327aca73aff0bc, type: 3}
+  deathSFX:
+  - {fileID: 8300000, guid: 826002a9a8101484ab5f6edd1c8504b2, type: 3}
+  damagedSFX:
+  - {fileID: 8300000, guid: 738935ce3f8506a4091b6f1e8c643164, type: 3}
+  - {fileID: 8300000, guid: 400ccadd16fd0014dbcd3bffad70f900, type: 3}

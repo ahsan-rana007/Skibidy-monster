@@ -1,0 +1,30 @@
+# Blender MTL File: 'None'
+# Material Count: 2
+
+newmtl 31_daredevilnetflixfinal_0.2_0_0
+Ns 94.117647
+Ka 1.000000 1.000000 1.000000
+Kd 0.710799 0.738240 0.491476
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 0.000000
+illum 2
+map_Kd Daredevil Netflix\Daredevil_Netflix_Diff_MarvelChanges.png
+map_Bump Daredevil Netflix\\Daredevil_Netflix_Norm_MarvelChanges.png
+map_Ke Daredevil Netflix\\Daredevil_Netflix_Emissive_MarvelChanges.png
+map_d Daredevil Netflix\\Daredevil_Netflix_Diff_MarvelChanges.png
+
+newmtl 31_skindaredevilnetflixfinal_0.2_0_0
+Ns 94.117647
+Ka 1.000000 1.000000 1.000000
+Kd 0.610967 0.427547 0.671648
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 0.000000
+illum 2
+map_Kd Daredevil Netflix\Daredevil_Netflix_Diff_MarvelChanges.png
+map_Bump Daredevil Netflix\\Daredevil_Netflix_Norm_MarvelChanges.png
+map_Ke Daredevil Netflix\\Daredevil_Netflix_Emissive_MarvelChanges.png
+map_d Daredevil Netflix\\Daredevil_Netflix_Diff_MarvelChanges.png
