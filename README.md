@@ -1,5 +1,7 @@
 # Skibidy Monster (Merge Battle: Monster Fight)
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/Skibidy-monster/)**
+
 A first-person monster-fight game built in Unity (product name "Merge Battle: Monster Fight"). Players explore 3D levels with mobile FPS controls, fight enemy monsters including the toilet-monster characters, and progress through menu, splash and game scenes.
 
 ## Gameplay / Features
