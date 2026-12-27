@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "908435337406",
+    "project_id": "skibidymonster-7e155",
+    "storage_bucket": "skibidymonster-7e155.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:908435337406:android:269bf663aec7bea9496eef",
+        "android_client_info": {
+          "package_name": "com.mergemonsterfight.mergebattle.saremco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR_GOOGLE_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
